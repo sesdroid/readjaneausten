@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Northanger Abbey - Introduction</title>
+  <subtitle>Read here chapter by chapter</subtitle>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #fff;
+    }
+    .intro-title {
+      position: absolute;
+      top: 40px;
+      left: 0;
+      width: 100%;
+      text-align: center;
+      font-size: 2.5em;
+      font-family: 'Janeaus', serif;
+      letter-spacing: 2px;
+    }
+
+    .intro-subtitle {
+      position: absolute;
+      top: 30px;
+      left: 0;
+      width: 100%;
+      text-align: center;
+      font-size: 1.2em;
+      font-family: 'Janeaus', serif;
+      letter-spacing: 1px;
+      color: #555;
+    }
+
+    .intro-square {
+      width: 180px;
+      height: 180px;
+      background: #eee;
+      border: 2px solid #333;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 1.2em;
+      transition: box-shadow 0.2s;
+    }
+    .intro-square:hover {
+      box-shadow: 0 0 10px #aaa;
+    }
+  </style>
+</head>
+<body>
+  <div class="intro-title">Northanger Abbey</div>
+  <div class="intro-square" onclick="window.location.href='index.html'">
+    <!-- Blank square, click to enter -->
+  </div>
+</body>
+</html>

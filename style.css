@@ -1,0 +1,38 @@
+/* Flex layout for character network */
+.network-flex {
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+}
+.network-heatmap {
+  flex: 2;
+}
+.network-list {
+  flex: 1;
+  min-width: 220px;
+}
+@font-face {
+  font-family: 'Janeaus';
+  src: url('janeaus.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body, * {
+  font-family: 'Janeaus', serif !important;
+}
+#chapters {
+  margin-bottom: 10px;
+}
+
+#chapters button {
+  margin: 3px;
+  padding: 5px 10px;
+  border: 1px solid #444;
+  background: #eee;
+  cursor: pointer;
+}
+
+#chapters button:hover {
+  background: #ccc;
+}
